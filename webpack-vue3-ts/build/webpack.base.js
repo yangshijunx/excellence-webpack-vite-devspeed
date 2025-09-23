@@ -16,6 +16,15 @@ module.exports = {
     clean: true, // webpack4需要配置clean-webpack-plugin来删除dist文件,webpack5内置了
     publicPath: "/", // 打包后文件的公共前缀路径
   },
+  optimization: {
+    minimize: false, // 关闭代码压缩,测试多线程打包速度对比
+    usedExports: true,
+    concatenateModules: false, // 禁用模块合并，显示tree-shaking效果
+  },
+  stats: {
+    usedExports: false, // 标记未使用的导出
+    providedExports: false, // 显示模块提供的导出
+  },
   module: {
     rules: [
       {

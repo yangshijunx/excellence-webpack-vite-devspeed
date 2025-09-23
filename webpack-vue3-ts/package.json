@@ -46,6 +46,7 @@
     "webpack-dev-server": "^5.2.2"
   },
   "dependencies": {
+    "core-js": "^3.45.1",
     "vue": "^3.5.21"
   }
 }
